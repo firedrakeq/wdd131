@@ -1,1 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enugu Trails &amp; Heritage Guide | Trails &amp; Landmarks</title>
+  <meta name="description" content="Filter Enugu waterfalls, caves, lakes, and historic landmarks with entry fees, opening hours, and directions.">
+  <meta name="author" content="Quentin Chime">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/enugu-trails.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ET</span>
+        <span class="brand-title">Enugu Trails</span>
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="trails.html" class="active">Trails</a>
+        <a href="food.html">Food</a>
+        <a href="plan.html">Plan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-header">
+      <h1>Trails, Waterfalls &amp; Heritage Sites</h1>
+      <p>Filter attractions by category to check weekend visiting hours and gate entry fees.</p>
+    </section>
+
+    <div class="filter-bar" role="group" aria-label="Filter attractions by category">
+      <button type="button" class="filter-btn active" data-category="all">All Sites</button>
+      <button type="button" class="filter-btn" data-category="waterfalls">Waterfalls &amp; Caves</button>
+      <button type="button" class="filter-btn" data-category="lakes-hills">Lakes &amp; Hills</button>
+      <button type="button" class="filter-btn" data-category="heritage">Coal Heritage</button>
+    </div>
+
+    <section id="trails-container" class="card-grid" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Enugu Trails &amp; Heritage Guide | Quentin Chime | Enugu, Nigeria</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">Image &amp; Content References</a></p>
+  </footer>
+</body>
+</html>
 
