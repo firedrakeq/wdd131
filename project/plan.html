@@ -1,1 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enugu Trails &amp; Heritage Guide | Trip Planner &amp; Budget</title>
+  <meta name="description" content="Calculate your one-day Enugu nature tour budget and submit a custom trail itinerary request.">
+  <meta name="author" content="Quentin Chime">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/enugu-trails.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">ET</span>
+        <span class="brand-title">Enugu Trails</span>
+      </a>
+      <button id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="trails.html">Trails</a>
+        <a href="food.html">Food</a>
+        <a href="plan.html" class="active">Plan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-header">
+      <h1>Plan Your Enugu Visit</h1>
+      <p>Estimate group tour expenses or request a custom trail schedule.</p>
+    </section>
+
+    <div class="plan-layout">
+      <section class="form-panel">
+        <h2>One-Day Trip Budget Estimator</h2>
+        <form id="budget-form">
+          <div class="form-group">
+            <label for="guests">Number of Visitors</label>
+            <input type="number" id="guests" name="guests" min="1" max="30" value="2" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tour-tier">Tour Package Type</label>
+            <select id="tour-tier" name="tour-tier" required>
+              <option value="self-guided">Self-Guided Entry &amp; Local Transit (₦3,500/person)</option>
+              <option value="guided">Guided Half-Day Waterfall Tour (₦7,500/person)</option>
+              <option value="full-day">Full-Day Nature &amp; Heritage Tour (₦12,000/person)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="include-lunch">
+              <input type="checkbox" id="include-lunch" name="include-lunch">
+              Include Local Lunch Stop (Okpa &amp; Abacha Tasting — +₦2,500/person)
+            </label>
+          </div>
+
+          <button type="submit" class="btn">Calculate &amp; Save Budget</button>
+        </form>
+
+        <div id="budget-output" class="result-box hidden" aria-live="polite"></div>
+      </section>
+
+      <section class="form-panel">
+        <h2>Request a Trail Itinerary</h2>
+        <form id="inquiry-form">
+          <div class="form-group">
+            <label for="visitor-name">Full Name</label>
+            <input type="text" id="visitor-name" name="visitor-name" placeholder="e.g., Chioma Okafor" required>
+          </div>
+
+          <div class="form-group">
+            <label for="visitor-email">Email Address</label>
+            <input type="email" id="visitor-email" name="visitor-email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="visit-date">Preferred Visit Date</label>
+            <input type="date" id="visit-date" name="visit-date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="trail-select">Primary Destination</label>
+            <select id="trail-select" name="trail-select" required>
+              <option value="" disabled selected>Select a destination...</option>
+              <option value="Awhum Waterfall & Cave">Awhum Waterfall &amp; Cave</option>
+              <option value="Ngwo Pine Forest">Ngwo Pine Forest &amp; Cave</option>
+              <option value="Nike Lake Resort">Nike Lake Resort</option>
+              <option value="Ezeagu Tourist Complex">Ezeagu Tourist Complex</option>
+              <option value="Milliken Hill & Coal Mine">Milliken Hill &amp; Coal Mine Heritage</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Group Notes or Accessibility Needs</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Tell us about your group size or questions..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Submit Itinerary Request</button>
+        </form>
+
+        <div id="inquiry-output" class="result-box hidden" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Enugu Trails &amp; Heritage Guide | Quentin Chime | Enugu, Nigeria</p>
+    <p id="lastModified"></p>
+    <p><a href="references.html">Image &amp; Content References</a></p>
+  </footer>
+</body>
+</html>
 
