@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Enugu Trails &amp; Heritage Guide | Trails &amp; Landmarks</title>
-  <meta name="description" content="Filter Enugu waterfalls, caves, lakes, and historic landmarks with entry fees, opening hours, and directions.">
+  <title>Enugu Trails &amp; Heritage Guide | Home</title>
+  <meta name="description" content="Explore Enugu State's waterfalls, pine forests, historic coal mines, and authentic Igbo cuisine with visitor tips and a trip budget planner.">
   <meta name="author" content="Quentin Chime">
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
@@ -21,8 +21,8 @@
       </a>
       <button id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
       <nav id="primary-nav">
-        <a href="index.html">Home</a>
-        <a href="trails.html" class="active">Trails</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="trails.html">Trails</a>
         <a href="food.html">Food</a>
         <a href="plan.html">Plan</a>
       </nav>
@@ -30,19 +30,59 @@
   </header>
 
   <main>
-    <section class="section-header">
-      <h1>Trails, Waterfalls &amp; Heritage Sites</h1>
-      <p>Filter attractions by category to check weekend visiting hours and gate entry fees.</p>
+    <section class="hero">
+      <div>
+        <h1>Discover the Hills, Waterfalls &amp; Heritage of Enugu</h1>
+        <p>Plan your weekend adventure across Nigeria's Coal City—from cascading monastery waterfalls and serene pine forests to authentic local kitchens.</p>
+        <a href="trails.html" class="btn">Explore Trails &amp; Fees</a>
+      </div>
+      <img src="images/hero-enugu-hills.webp" alt="Scenic green rolling hills overlooking Enugu city" width="800" height="500">
     </section>
 
-    <div class="filter-bar" role="group" aria-label="Filter attractions by category">
-      <button type="button" class="filter-btn active" data-category="all">All Sites</button>
-      <button type="button" class="filter-btn" data-category="waterfalls">Waterfalls &amp; Caves</button>
-      <button type="button" class="filter-btn" data-category="lakes-hills">Lakes &amp; Hills</button>
-      <button type="button" class="filter-btn" data-category="heritage">Coal Heritage</button>
-    </div>
+    <section>
+      <div class="section-header">
+        <h2>Featured Highlights</h2>
+        <p>Three essential experiences for every first-time and returning visitor.</p>
+      </div>
 
-    <section id="trails-container" class="card-grid" aria-live="polite"></section>
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/awhum-waterfall.webp" alt="Awhum Waterfall cascading beside rock cliffs" loading="lazy" width="600" height="400">
+          <div class="card-body">
+            <span class="badge">Nature</span>
+            <h3>Waterfalls &amp; Pine Forests</h3>
+            <p>Hike through the cool canopy of Ngwo Pine Forest or visit the 30-meter Awhum Waterfall and limestone caves.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/coal-mine.webp" alt="Historic coal mining heritage landmark in Enugu" loading="lazy" width="600" height="400">
+          <div class="card-body">
+            <span class="badge">Culture</span>
+            <h3>Coal City Heritage</h3>
+            <p>Walk the winding ridge of Milliken Hill and uncover the 1909 mining history that shaped Enugu State.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/okpa-dish.webp" alt="Freshly steamed Okpa wrapped in green banana leaves" loading="lazy" width="600" height="400">
+          <div class="card-body">
+            <span class="badge">Cuisine</span>
+            <h3>Authentic Enugu Flavors</h3>
+            <p>Taste freshly steamed Okpa at 9th Mile, spicy Abacha in New Haven, and evening Nkwobi platters.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="tips-box">
+      <h2>Quick Visitor Tips</h2>
+      <ul>
+        <li><strong>Best Visiting Hours:</strong> Arrive at waterfalls and caves between 8:00 AM and 11:00 AM for cooler weather and clear photography light.</li>
+        <li><strong>Footwear &amp; Gear:</strong> Wear sturdy, non-slip hiking shoes for wet limestone steps around Awhum and Ngwo caves.</li>
+        <li><strong>Cash &amp; Entry Fees:</strong> Carry small Naira denominations (₦500–₦2,000) for community gate tickets and local snack vendors.</li>
+      </ul>
+    </aside>
   </main>
 
   <footer>
@@ -52,4 +92,3 @@
   </footer>
 </body>
 </html>
-
